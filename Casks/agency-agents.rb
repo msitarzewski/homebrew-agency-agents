@@ -1,9 +1,9 @@
 cask "agency-agents" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.3.2"
-  sha256 arm:   "c1a291e1db7bb7599edbe217ae62a28b855e14d8dfa51452659261ed6e2af06b",
-         intel: "8db1ec85d330bd7f6c3e6c8ab7df7abdcb262ae97fb6e602b61f74d25ecce497"
+  version "0.3.3"
+  sha256 arm:   "4c989c3b93ddf0e94d8f300e1ccf43fc966535592bd5d806d60693ed77ef9b01",
+         intel: "e6ffeff7eb2f5a8692d4f2e2c307a7fa9b04aa5934a9eca83858fe5f01fef44e"
 
   url "https://github.com/msitarzewski/agency-agents-app/releases/download/v#{version}/Agency_Agents_#{version}_#{arch}.dmg"
   name "Agency Agents"
